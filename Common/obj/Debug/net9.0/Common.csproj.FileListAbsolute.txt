@@ -1,0 +1,12 @@
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/bin/Debug/net9.0/Common.deps.json
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/bin/Debug/net9.0/Common.dll
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/bin/Debug/net9.0/Common.pdb
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/obj/Debug/net9.0/Common.GeneratedMSBuildEditorConfig.editorconfig
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/obj/Debug/net9.0/Common.AssemblyInfoInputs.cache
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/obj/Debug/net9.0/Common.AssemblyInfo.cs
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/obj/Debug/net9.0/Common.csproj.CoreCompileInputs.cache
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/obj/Debug/net9.0/Common.dll
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/obj/Debug/net9.0/refint/Common.dll
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/obj/Debug/net9.0/Common.pdb
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/obj/Debug/net9.0/ref/Common.dll
+/home/mihai/Universitate/semestrul7/PAD/Agent Grpc/Common/obj/Debug/net9.0/Common.csproj.AssemblyReference.cache

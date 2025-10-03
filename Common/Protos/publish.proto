@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option csharp_namespace = "GrpcAgent";
+
+package greet;
+
+service Publisher {
+  rpc PublishMessage (PublishRequest) returns (PublishReply);
+}
+
+// modifica structura ca sa ruteze in baza noutatilor, evenimentelor, etc. 
+message PublishRequest {
+  string topic = 1;
+  string content = 2;
+}
+
+message PublishReply {
+  bool isSuccess = 1;
+}
